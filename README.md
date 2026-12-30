@@ -15,12 +15,6 @@ I clean messy data, find where businesses lose money, and build dashboards that 
 
 ---
 
-### 🚀 Currently Working On
-- 🔨 Building my first end-to-end project: an e-commerce sales & customer analysis (MySQL → Python → Power BI)
-- 📚 Sharpening SQL (joins, CTEs, window functions) and Power BI (DAX)
-- 🎯 Goal: publish 1 real, business-focused project every month
-
----
 
 ### 📫 Let's Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
