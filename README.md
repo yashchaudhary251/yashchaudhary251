@@ -1,7 +1,7 @@
-# Hi, I'm [Yash Chaudhary] 👋
+# Hi, I'm Yash Chaudhary 👋
 
 ### Data Analyst | Turning messy sales & customer data into profit insights
-📍 [UP,Bijnor], India · 💼 Open to Data Analyst jobs & freelance projects
+📍 Bijnor, Uttar Pradesh, India · 💼 Open to Data Analyst jobs & freelance projects
 
 I clean messy data, find where businesses lose money, and build dashboards that help them decide faster, using **MySQL**, **Python (pandas)** and **Power BI**.
 
@@ -15,10 +15,10 @@ I clean messy data, find where businesses lose money, and build dashboards that 
 
 ---
 
-### 🌟 Featured Projects
-| Project | What I Found | Tools |
-| :--- | :--- | :--- |
-| **[Project name](link-to-repo)** | [One real result, with a number] | MySQL, Python, Power BI |
+### 🚀 Currently Working On
+- 🔨 Building my first end-to-end project: an e-commerce sales & customer analysis (MySQL → Python → Power BI)
+- 📚 Sharpening SQL (joins, CTEs, window functions) and Power BI (DAX)
+- 🎯 Goal: publish 1 real, business-focused project every month
 
 ---
 
